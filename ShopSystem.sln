@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Orders.Service", "ShopSystem\Orders.Service.csproj", "{BA488429-B986-4E2A-B69D-F530E39147BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Payments.Service", "Payments.Service\Payments.Service.csproj", "{5F31A918-B449-47D2-9DF1-22ABB4FCC954}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiGateway", "ApiGateway\ApiGateway.csproj", "{EE5625A1-0775-4AB5-8CE8-98E4855C3802}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA488429-B986-4E2A-B69D-F530E39147BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA488429-B986-4E2A-B69D-F530E39147BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA488429-B986-4E2A-B69D-F530E39147BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA488429-B986-4E2A-B69D-F530E39147BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5F31A918-B449-47D2-9DF1-22ABB4FCC954}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5F31A918-B449-47D2-9DF1-22ABB4FCC954}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5F31A918-B449-47D2-9DF1-22ABB4FCC954}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5F31A918-B449-47D2-9DF1-22ABB4FCC954}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE5625A1-0775-4AB5-8CE8-98E4855C3802}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE5625A1-0775-4AB5-8CE8-98E4855C3802}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE5625A1-0775-4AB5-8CE8-98E4855C3802}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE5625A1-0775-4AB5-8CE8-98E4855C3802}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
